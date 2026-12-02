@@ -80,6 +80,7 @@ Weitere Optionen – *Design*, *Knöpfe*, *Schriftart…*, *Schmale Textspalte*,
 | `Sidebar` | `1` / `0` | Inhaltsverzeichnis anzeigen |
 | `DarkPages` | `1` / `0` | PDF-Seiten im dunklen Design abdunkeln |
 | `KeepImages` | `1` / `0` (Standard `0`) | Farbbilder in PDFs behalten auf dunklen Seiten ihre Originalfarben |
+| `DarkInvert` | `1` / `0` (Standard `0`) | Dunkle PDF-Seiten kehren alle Farben um wie SumatraPDF (Gelb wird Blau), nicht nur die Helligkeit; hilft bei hellem Text auf farbigen Flächen |
 | `BookFont` | Schriftname, leer = Standard | Schrift für E-Books |
 | `BookFontSize` | `6`–`40` (Standard `12`) | Textgröße für E-Books in Punkt |
 | `BookNarrow` | `1` / `0` | Schmale Textspalte für E-Books |

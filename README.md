@@ -80,6 +80,7 @@ More options – *Theme*, *Buttons*, *Font…*, *Narrow text column*, *Justify t
 | `Sidebar` | `1` / `0` | Show the table of contents |
 | `DarkPages` | `1` / `0` | Darken PDF pages in dark mode |
 | `KeepImages` | `1` / `0` (default `0`) | Colour pictures in PDFs keep their original colours on dark pages |
+| `DarkInvert` | `1` / `0` (default `0`) | Dark PDF pages invert every colour like SumatraPDF (yellow turns blue) instead of only the lightness; helps with light text on coloured shapes |
 | `BookFont` | font name, empty = default | E-book font |
 | `BookFontSize` | `6`–`40` (default `12`) | E-book text size in points |
 | `BookNarrow` | `1` / `0` | Narrow text column for e-books |
