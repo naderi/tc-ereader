@@ -80,6 +80,7 @@ Weitere Optionen – *Design*, *Knöpfe*, *Schriftart…*, *Schmale Textspalte*,
 | `SearchKey` | Buchstabe oder Ziffer (Standard `F`), `Ctrl+Shift+F`, leer = keine | Tastenkürzel, das in das Suchfeld der Leiste springt |
 | `Sidebar` | `1` / `0` | Inhaltsverzeichnis anzeigen |
 | `DarkPages` | `1` / `0` | PDF-Seiten im dunklen Design abdunkeln |
+| `DarkPagesLight` | `1` / `0` (Standard `0`) | PDF-Seiten auch im hellen Design abdunkeln |
 | `KeepImages` | `1` / `0` (Standard `0`) | Farbbilder in PDFs behalten auf dunklen Seiten ihre Originalfarben |
 | `DarkInvert` | `1` / `0` (Standard `0`) | Dunkle PDF-Seiten kehren alle Farben um, auch die Bilder, wie SumatraPDF (Gelb wird Blau), nicht nur die Helligkeit; hilft bei hellem Text auf farbigen Flächen |
 | `BookFont` | Schriftname, leer = Standard | Schrift für E-Books |

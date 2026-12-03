@@ -80,6 +80,7 @@ More options – *Theme*, *Buttons*, *Font…*, *Narrow text column*, *Justify t
 | `SearchKey` | letter or digit (default `F`), `Ctrl+Shift+F`, empty = none | Shortcut that jumps to the toolbar search field |
 | `Sidebar` | `1` / `0` | Show the table of contents |
 | `DarkPages` | `1` / `0` | Darken PDF pages in dark mode |
+| `DarkPagesLight` | `1` / `0` (default `0`) | Darken PDF pages also in light mode |
 | `KeepImages` | `1` / `0` (default `0`) | Colour pictures in PDFs keep their original colours on dark pages |
 | `DarkInvert` | `1` / `0` (default `0`) | Dark PDF pages invert every colour, pictures included, like SumatraPDF (yellow turns blue) instead of only the lightness; helps with light text on coloured shapes |
 | `BookFont` | font name, empty = default | E-book font |
