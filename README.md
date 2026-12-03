@@ -15,6 +15,7 @@ PDF pages are rendered by Windows itself, e-books are laid out as flowing text i
 - **FictionBook:** `.fb2`, `.fbz`, `.fb3`
 - **Mobipocket and Kindle:** `.mobi`, `.azw`, `.azw3`, `.prc`, `.pdb` – MOBI 6, KF8, PalmDOC, eReader (unprotected, as plain text); books with DRM cannot be shown
 - **Text documents:** `.docx`, `.docm` (Word), `.odt` (OpenDocument), `.rtf` – shown as a flowing book with headings, lists, tables, footnotes and pictures; this is a reader, not a Word replacement: the original formatting (page layout, columns, fonts, headers and footers) is not reproduced
+- **HTML pages:** `.html`, `.htm`, `.xhtml` – shown as a flowing page with headings, lists, tables, links and pictures next to the file; this is not a full HTML renderer: no scripts, and complex CSS (Flexbox, Grid, positioning) and web-app pages are not reproduced; pages that build their content with JavaScript (single-page apps, bundled "standalone" files) only show a note that they need a browser
 - **Comic books:** `.cbz`, `.cbr`, `.cb7`, `.cbt` – CBR and CB7 use the UnRAR and 7-Zip libraries of Total Commander (`UNRAR64.DLL`, `TC7Z64.DLL`; `UNRAR.DLL`, `TC7Z.DLL` for 32 bit)
 
 ## Features

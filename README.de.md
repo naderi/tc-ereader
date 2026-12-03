@@ -15,6 +15,7 @@ PDF-Seiten zeichnet Windows selbst, E-Books werden als fließender Text in einer
 - **FictionBook:** `.fb2`, `.fbz`, `.fb3`
 - **Mobipocket und Kindle:** `.mobi`, `.azw`, `.azw3`, `.prc`, `.pdb` – MOBI 6, KF8, PalmDOC, eReader (ungeschützt, als reiner Text); Bücher mit Kopierschutz (DRM) können nicht angezeigt werden
 - **Textdokumente:** `.docx`, `.docm` (Word), `.odt` (OpenDocument), `.rtf` – als fließendes Buch mit Überschriften, Listen, Tabellen, Fußnoten und Bildern; das ist ein Lesewerkzeug, kein Word-Ersatz: die ursprüngliche Formatierung (Seitenlayout, Spalten, Schriften, Kopf- und Fußzeilen) wird nicht nachgebildet
+- **HTML-Seiten:** `.html`, `.htm`, `.xhtml` – als fließende Seite mit Überschriften, Listen, Tabellen, Links und Bildern neben der Datei; das ist kein vollwertiger HTML-Renderer: keine Skripte, komplexes CSS (Flexbox, Grid, Positionierung) und Web-App-Seiten werden nicht nachgebildet; Seiten, die ihren Inhalt per JavaScript aufbauen (Single-Page-Apps, gebündelte „Standalone“-Dateien), zeigen nur einen Hinweis, dass sie einen Browser brauchen
 - **Comics:** `.cbz`, `.cbr`, `.cb7`, `.cbt` – CBR und CB7 nutzen die UnRAR- und 7-Zip-Bibliotheken des Total Commanders (`UNRAR64.DLL`, `TC7Z64.DLL`; `UNRAR.DLL`, `TC7Z.DLL` für 32 Bit)
 
 ## Funktionen
