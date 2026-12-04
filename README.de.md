@@ -86,6 +86,7 @@ Weitere Optionen – *Design*, *Knöpfe*, *Schriftart…*, *Schmale Textspalte*,
 | `BookFont` | Schriftname, leer = Standard | Schrift für E-Books |
 | `BookFontSize` | `6`–`40` (Standard `12`) | Textgröße für E-Books in Punkt |
 | `BookNarrow` | `1` / `0` | Schmale Textspalte für E-Books |
+| `BookNarrowWidth` | `20`–`200` (Standard `38`) | Breite der schmalen Textspalte in em; der Schieberegler und die Knöpfe − / + neben dem Knopf *Volle Breite / Lesespalte* ändern sie mit der Maus |
 | `Justify` | `0` wie im Buch (Standard), `1` alles im Blocksatz, `2` nie | Blocksatz in E-Books und Dokumenten (*Blocksatz* im Kontextmenü schaltet zwischen `0` und `1`) |
 | `ParaIndent` | `0`–`100` (Standard `0`) | Einzug der ersten Zeile von Absätzen in Zehntel-em, z. B. `15` = 1,5 em (*Absatzeinzug* im Kontextmenü schaltet zwischen `0` und `15`) |
 | `FootnotePreview` | `1` / `0` (Standard `1`) | Über einem Link im E-Book (Fußnote) zeigt der Tooltip den Text des Ziels |

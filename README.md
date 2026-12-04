@@ -86,6 +86,7 @@ More options – *Theme*, *Buttons*, *Font…*, *Narrow text column*, *Justify t
 | `BookFont` | font name, empty = default | E-book font |
 | `BookFontSize` | `6`–`40` (default `12`) | E-book text size in points |
 | `BookNarrow` | `1` / `0` | Narrow text column for e-books |
+| `BookNarrowWidth` | `20`–`200` (default `38`) | Width of the narrow text column in em; the slider and the − / + buttons next to the *Full width / reading column* button change it with the mouse |
 | `Justify` | `0` as the book says (default), `1` justify all text, `2` never | Justified text in e-books and documents (*Justify text* in the context menu switches between `0` and `1`) |
 | `ParaIndent` | `0`–`100` (default `0`) | First-line indent of paragraphs in tenths of an em, e.g. `15` = 1.5 em (*Paragraph indent* in the context menu switches between `0` and `15`) |
 | `FootnotePreview` | `1` / `0` (default `1`) | Hovering a link inside an e-book (footnote) shows the text of its target in the tooltip |
