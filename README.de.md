@@ -21,7 +21,7 @@ PDF-Seiten zeichnet Windows selbst, E-Books werden als fließender Text in einer
 ## Funktionen
 
 - Inhaltsverzeichnis in einer Seitenleiste: PDF-Lesezeichen, Kapitel und Überschriften von E-Books
-- Klickbare Links: Sprünge im Dokument, zurück mit Alt+Links, Webadressen öffnen sich im Browser
+- Klickbare Links: Sprünge im Dokument, zurück mit Alt+Links, Webadressen öffnen sich im Browser; in HTML-Seiten öffnen sich Links auf lokale Dateien, die eReader anzeigen kann, direkt im Lister (Alt+Links oder Rücktaste führt zur vorherigen Datei zurück)
 - Gehe zu Seite oder Kapitel, Seitenzähler in der Werkzeugleiste, Position im Lister-Titel
 - PDF: Seitenbreite, ganze Seite, Originalgröße und freier Zoom; unterschiedlich große Seiten werden einzeln eingepasst
 - PDF und Comics: aktuelle Seite oder alle Seiten drehen (Strg+R), für gescannte Dokumente, die quer oder auf dem Kopf stehen

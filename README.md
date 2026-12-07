@@ -21,7 +21,7 @@ PDF pages are rendered by Windows itself, e-books are laid out as flowing text i
 ## Features
 
 - Table of contents in a sidebar: PDF bookmarks, e-book chapters and headings
-- Clickable links: jumps within the document, back with Alt+Left, web addresses open in the browser
+- Clickable links: jumps within the document, back with Alt+Left, web addresses open in the browser; in HTML pages, links to local files that eReader can show open right in the Lister (Alt+Left or Backspace returns to the previous file)
 - Go to page or chapter, page counter in the toolbar, position in the Lister title
 - PDF: fit width, fit page, actual size and free zoom; pages of different sizes are each fitted on their own
 - PDF and comics: rotate the current page or all pages (Ctrl+R), for scanned documents that are sideways or upside down
