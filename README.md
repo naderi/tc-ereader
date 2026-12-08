@@ -22,6 +22,7 @@ PDF pages are rendered by Windows itself, e-books are laid out as flowing text i
 
 - Table of contents in a sidebar: PDF bookmarks, e-book chapters and headings
 - Clickable links: jumps within the document, back with Alt+Left, web addresses open in the browser; in HTML pages, links to local files that eReader can show open right in the Lister (Alt+Left or Backspace returns to the previous file)
+- Attachments in PDFs (files embedded in the document, e.g. the XML of ZUGFeRD / Factur-X invoices): a paper clip in the top right corner lists them, a click saves one (*Save as*); they are also in the context menu (*Attachments*) and are never opened or started by the plugin. The icon can be switched off (*Show paper clip icon* in the same menu, or `AttachmentIcon=0`)
 - Go to page or chapter, page counter in the toolbar, position in the Lister title
 - PDF: fit width, fit page, actual size and free zoom; pages of different sizes are each fitted on their own
 - PDF and comics: rotate the current page or all pages (Ctrl+R), for scanned documents that are sideways or upside down
@@ -83,6 +84,7 @@ More options – *Theme*, *Buttons*, *Font…*, *Narrow text column*, *Justify t
 | `DarkPagesLight` | `1` / `0` (default `0`) | Darken PDF pages also in light mode |
 | `KeepImages` | `1` / `0` (default `0`) | Colour pictures in PDFs keep their original colours on dark pages |
 | `DarkInvert` | `1` / `0` (default `0`) | Dark PDF pages invert every colour, pictures included, like SumatraPDF (yellow turns blue) instead of only the lightness; helps with light text on coloured shapes |
+| `AttachmentIcon` | `1` / `0` (default `1`) | Paper clip in the top right corner of PDFs with attachments |
 | `BookFont` | font name, empty = default | E-book font |
 | `BookFontSize` | `6`–`40` (default `12`) | E-book text size in points |
 | `BookNarrow` | `1` / `0` | Narrow text column for e-books |

@@ -22,6 +22,7 @@ PDF-Seiten zeichnet Windows selbst, E-Books werden als fließender Text in einer
 
 - Inhaltsverzeichnis in einer Seitenleiste: PDF-Lesezeichen, Kapitel und Überschriften von E-Books
 - Klickbare Links: Sprünge im Dokument, zurück mit Alt+Links, Webadressen öffnen sich im Browser; in HTML-Seiten öffnen sich Links auf lokale Dateien, die eReader anzeigen kann, direkt im Lister (Alt+Links oder Rücktaste führt zur vorherigen Datei zurück)
+- Anhänge in PDFs (im Dokument eingebettete Dateien, z. B. das XML von ZUGFeRD- bzw. Factur-X-Rechnungen): eine Büroklammer oben rechts listet sie auf, ein Klick speichert eine davon (*Speichern unter*); sie stehen auch im Kontextmenü (*Anhänge*) und werden vom Plugin nie geöffnet oder gestartet. Das Symbol lässt sich abschalten (*Büroklammer-Symbol anzeigen* im selben Menü oder `AttachmentIcon=0`)
 - Gehe zu Seite oder Kapitel, Seitenzähler in der Werkzeugleiste, Position im Lister-Titel
 - PDF: Seitenbreite, ganze Seite, Originalgröße und freier Zoom; unterschiedlich große Seiten werden einzeln eingepasst
 - PDF und Comics: aktuelle Seite oder alle Seiten drehen (Strg+R), für gescannte Dokumente, die quer oder auf dem Kopf stehen
@@ -83,6 +84,7 @@ Weitere Optionen – *Design*, *Knöpfe*, *Schriftart…*, *Schmale Textspalte*,
 | `DarkPagesLight` | `1` / `0` (Standard `0`) | PDF-Seiten auch im hellen Design abdunkeln |
 | `KeepImages` | `1` / `0` (Standard `0`) | Farbbilder in PDFs behalten auf dunklen Seiten ihre Originalfarben |
 | `DarkInvert` | `1` / `0` (Standard `0`) | Dunkle PDF-Seiten kehren alle Farben um, auch die Bilder, wie SumatraPDF (Gelb wird Blau), nicht nur die Helligkeit; hilft bei hellem Text auf farbigen Flächen |
+| `AttachmentIcon` | `1` / `0` (Standard `1`) | Büroklammer oben rechts bei PDFs mit Anhängen |
 | `BookFont` | Schriftname, leer = Standard | Schrift für E-Books |
 | `BookFontSize` | `6`–`40` (Standard `12`) | Textgröße für E-Books in Punkt |
 | `BookNarrow` | `1` / `0` | Schmale Textspalte für E-Books |
