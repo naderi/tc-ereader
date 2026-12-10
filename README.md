@@ -34,7 +34,7 @@ PDF pages are rendered by Windows itself, e-books are laid out as flowing text i
 - Thumbnails for Total Commander's thumbnail view (cover or first page)
 - Light and dark design (automatic like Windows, like Total Commander, or fixed) in the Windows 11 look; in dark mode PDF pages can be darkened too, optionally with colour pictures kept in their original colours (`KeepImages=1` or *Pictures in original colours* in the context menu), or with every colour inverted like in SumatraPDF (`DarkInvert=1` or *Invert all colours* in the context menu); *Edit settings* in the context menu opens `eReader.ini` in Total Commander's editor
 - Pages are rendered in the background: the Lister stays responsive, even with large books
-- Book info (title, author, series, publisher, date, language, ISBN, description, file) in the info dialog (F1) and the context menu, with the book's cover; the *Copy info* button (or Ctrl+C) copies it as text
+- Book info (title, author, series, publisher, date, language, ISBN, description, file) in the info dialog (F1) and the context menu, with the book's cover; for PDF files it also names the PDF/A level the file declares, e.g. PDF/A-2b (not validated); the *Copy info* button (or Ctrl+C) copies it as text
 - Tooltips on all toolbar buttons and on links; hovering a footnote link in an e-book shows the note's text right there (`FootnotePreview=0` turns it off), Alt+Left or Backspace jumps back after a click; the info button sits in the toolbar, so the whole window is for reading; the buttons can also move to a status bar at the bottom or be hidden (*Buttons* in the context menu)
 - English and German user interface (follows the Windows language)
 
