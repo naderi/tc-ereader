@@ -33,6 +33,8 @@ PDF pages are rendered by Windows itself, e-books are laid out as flowing text i
 - Printing (File > Print): PDF and comic pages fitted to the paper, e-books chapter by chapter in print layout; page ranges (e.g. `3-5,9`), preset to the shown page in PDFs and comics
 - Thumbnails for Total Commander's thumbnail view (cover or first page)
 - Light and dark design (automatic like Windows, like Total Commander, or fixed) in the Windows 11 look; in dark mode PDF pages can be darkened too, optionally with colour pictures kept in their original colours (`KeepImages=1` or *Pictures in original colours* in the context menu), or with every colour inverted like in SumatraPDF (`DarkInvert=1` or *Invert all colours* in the context menu); *Edit settings* in the context menu opens `eReader.ini` in Total Commander's editor
+- Look up the selected word on a website: *Look up* in the context menu lists the sites of the `[LookUp]` section (default: Wiktionary, DuckDuckGo, in German also DWDS); `LookupKey=` (default `Ctrl+Shift+W`) opens the one named by `LookupSite=`. The word is sent only when you pick a site
+- Open the file in another program: *Open with* in the context menu lists the programs of the `[External]` section; `ExternalKey=` (default `Ctrl+E`, also an F key such as `F4`) starts the first one
 - Pages are rendered in the background: the Lister stays responsive, even with large books
 - Book info (title, author, series, publisher, date, language, ISBN, description, file) in the info dialog (F1) and the context menu, with the book's cover; for PDF files it also names the PDF/A level the file declares, e.g. PDF/A-2b (not validated); the *Copy info* button (or Ctrl+C) copies it as text
 - Tooltips on all toolbar buttons and on links; hovering a footnote link in an e-book shows the note's text right there (`FootnotePreview=0` turns it off), Alt+Left or Backspace jumps back after a click; the info button sits in the toolbar, so the whole window is for reading; the buttons can also move to a status bar at the bottom or be hidden (*Buttons* in the context menu)
@@ -84,6 +86,10 @@ More options – *Theme*, *Buttons*, *Font…*, *Narrow text column*, *Justify t
 | `DarkPagesLight` | `1` / `0` (default `0`) | Darken PDF pages also in light mode |
 | `KeepImages` | `1` / `0` (default `0`) | Colour pictures in PDFs keep their original colours on dark pages |
 | `DarkInvert` | `1` / `0` (default `0`) | Dark PDF pages invert every colour, pictures included, like SumatraPDF (yellow turns blue) instead of only the lightness; helps with light text on coloured shapes |
+| `DarkBlack` | `1` / `0` (default `0`) | Pure black instead of dark grey behind the document, for OLED screens (*Black background (OLED)* in the context menu) |
+| `LookupKey` | e.g. `Ctrl+Shift+W` (default), empty = none | Looks up the selected word on the site named by `LookupSite` |
+| `LookupSite` | site name, empty = the first one | Website that `LookupKey` opens |
+| `ExternalKey` | e.g. `Ctrl+E` (default), `Ctrl+Shift+E`, `F4`; empty = none | Opens the file with the first program of `[External]` (Total Commander may keep F4 for its own editor) |
 | `AttachmentIcon` | `1` / `0` (default `1`) | Paper clip in the top right corner of PDFs with attachments |
 | `BookFont` | font name, empty = default | E-book font |
 | `BookFontSize` | `6`–`40` (default `12`) | E-book text size in points |
@@ -92,6 +98,22 @@ More options – *Theme*, *Buttons*, *Font…*, *Narrow text column*, *Justify t
 | `Justify` | `0` as the book says (default), `1` justify all text, `2` never | Justified text in e-books and documents (*Justify text* in the context menu switches between `0` and `1`) |
 | `ParaIndent` | `0`–`100` (default `0`) | First-line indent of paragraphs in tenths of an em, e.g. `15` = 1.5 em (*Paragraph indent* in the context menu switches between `0` and `15`) |
 | `FootnotePreview` | `1` / `0` (default `1`) | Hovering a link inside an e-book (footnote) shows the text of its target in the tooltip |
+
+### Look up and Open with
+
+Two more sections of `eReader.ini` fill the context menu entries *Look up* and *Open with*:
+
+```ini
+[LookUp]
+DWDS=https://www.dwds.de/wb/%s
+Wiktionary=https://de.wiktionary.org/wiki/%s
+
+[External]
+Acrobat=%ProgramFiles(x86)%\Adobe\Acrobat Reader DC\Reader\AcroRd32.exe %s
+SumatraPDF=%MyDir%\Pdf\SumatraPDF\SumatraPDF.exe %s
+```
+
+In `[LookUp]`, `%s` stands for the selected word (http and https addresses only); without the section Wiktionary and DuckDuckGo are offered. In `[External]`, `%s` stands for the open file (without it the file is appended), `%MyDir%` is the folder of the plugin and environment variables work; without the section there is no *Open with* entry.
 
 ## Languages
 

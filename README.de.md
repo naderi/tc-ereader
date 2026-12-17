@@ -33,6 +33,8 @@ PDF-Seiten zeichnet Windows selbst, E-Books werden als fließender Text in einer
 - Drucken (Datei > Drucken): PDF- und Comic-Seiten eingepasst aufs Papier, E-Books Kapitel für Kapitel im Drucklayout; Seitenbereiche (z. B. `3-5,9`), bei PDF und Comics mit der angezeigten Seite vorbelegt
 - Miniaturansichten für die Thumbnail-Ansicht des Total Commander (Cover oder erste Seite)
 - Helles und dunkles Design (automatisch wie Windows, wie Total Commander oder fest) im Windows-11-Look; im dunklen Design lassen sich auch PDF-Seiten abdunkeln, auf Wunsch mit Farbbildern in ihren Originalfarben (`KeepImages=1` oder *Bilder in Originalfarben* im Kontextmenü) oder mit umgekehrten Farben wie in SumatraPDF (`DarkInvert=1` oder *Alle Farben invertieren* im Kontextmenü); *Einstellungen bearbeiten* im Kontextmenü öffnet `eReader.ini` im Editor des Total Commander
+- Das markierte Wort auf einer Webseite nachschlagen: *Nachschlagen* im Kontextmenü zeigt die Seiten des Abschnitts `[LookUp]` (Standard: Wiktionary, DuckDuckGo, auf Deutsch auch DWDS); `LookupKey=` (Standard `Ctrl+Shift+W`) öffnet die unter `LookupSite=` genannte. Das Wort wird nur gesendet, wenn du eine Seite wählst
+- Die Datei in einem anderen Programm öffnen: *Öffnen mit* im Kontextmenü zeigt die Programme des Abschnitts `[External]`; `ExternalKey=` (Standard `Ctrl+E`, auch eine F-Taste wie `F4`) startet das erste
 - Seiten werden im Hintergrund gezeichnet: Der Lister bleibt bedienbar, auch bei großen Büchern
 - Buchinfo (Titel, Autor, Reihe, Verlag, Datum, Sprache, ISBN, Beschreibung, Datei) im Info-Dialog (F1) und im Kontextmenü, mit dem Cover des Buchs; bei PDF-Dateien steht dort auch die PDF/A-Stufe, die die Datei angibt, z. B. PDF/A-2b (ohne Prüfung); der Knopf *Info kopieren* (oder Strg+C) kopiert sie als Text
 - Tooltips an allen Symbolleisten-Buttons und an Links; fährt man in einem E-Book über einen Fußnoten-Link, zeigt der Tooltip gleich den Text der Fußnote (`FootnotePreview=0` schaltet das ab), nach einem Klick springt Alt+Links oder die Rücktaste zurück; der Info-Button sitzt in der Symbolleiste, das ganze Fenster dient dem Lesen; die Knöpfe lassen sich auch in eine Statusleiste unten verschieben oder ausblenden (*Knöpfe* im Kontextmenü)
@@ -84,6 +86,10 @@ Weitere Optionen – *Design*, *Knöpfe*, *Schriftart…*, *Schmale Textspalte*,
 | `DarkPagesLight` | `1` / `0` (Standard `0`) | PDF-Seiten auch im hellen Design abdunkeln |
 | `KeepImages` | `1` / `0` (Standard `0`) | Farbbilder in PDFs behalten auf dunklen Seiten ihre Originalfarben |
 | `DarkInvert` | `1` / `0` (Standard `0`) | Dunkle PDF-Seiten kehren alle Farben um, auch die Bilder, wie SumatraPDF (Gelb wird Blau), nicht nur die Helligkeit; hilft bei hellem Text auf farbigen Flächen |
+| `DarkBlack` | `1` / `0` (Standard `0`) | Reines Schwarz statt dunklem Grau hinter dem Dokument, für OLED-Bildschirme (*Schwarzer Hintergrund (OLED)* im Kontextmenü) |
+| `LookupKey` | z. B. `Ctrl+Shift+W` (Standard), leer = keine | Schlägt das markierte Wort auf der unter `LookupSite` genannten Seite nach |
+| `LookupSite` | Name der Seite, leer = die erste | Webseite, die `LookupKey` öffnet |
+| `ExternalKey` | z. B. `Ctrl+E` (Standard), `Ctrl+Shift+E`, `F4`; leer = keine | Öffnet die Datei mit dem ersten Programm aus `[External]` (F4 behält Total Commander unter Umständen für seinen eigenen Editor) |
 | `AttachmentIcon` | `1` / `0` (Standard `1`) | Büroklammer oben rechts bei PDFs mit Anhängen |
 | `BookFont` | Schriftname, leer = Standard | Schrift für E-Books |
 | `BookFontSize` | `6`–`40` (Standard `12`) | Textgröße für E-Books in Punkt |
@@ -92,6 +98,22 @@ Weitere Optionen – *Design*, *Knöpfe*, *Schriftart…*, *Schmale Textspalte*,
 | `Justify` | `0` wie im Buch (Standard), `1` alles im Blocksatz, `2` nie | Blocksatz in E-Books und Dokumenten (*Blocksatz* im Kontextmenü schaltet zwischen `0` und `1`) |
 | `ParaIndent` | `0`–`100` (Standard `0`) | Einzug der ersten Zeile von Absätzen in Zehntel-em, z. B. `15` = 1,5 em (*Absatzeinzug* im Kontextmenü schaltet zwischen `0` und `15`) |
 | `FootnotePreview` | `1` / `0` (Standard `1`) | Über einem Link im E-Book (Fußnote) zeigt der Tooltip den Text des Ziels |
+
+### Nachschlagen und Öffnen mit
+
+Zwei weitere Abschnitte der `eReader.ini` füllen die Kontextmenü-Einträge *Nachschlagen* und *Öffnen mit*:
+
+```ini
+[LookUp]
+DWDS=https://www.dwds.de/wb/%s
+Wiktionary=https://de.wiktionary.org/wiki/%s
+
+[External]
+Acrobat=%ProgramFiles(x86)%\Adobe\Acrobat Reader DC\Reader\AcroRd32.exe %s
+SumatraPDF=%MyDir%\Pdf\SumatraPDF\SumatraPDF.exe %s
+```
+
+In `[LookUp]` steht `%s` für das markierte Wort (nur http- und https-Adressen); ohne den Abschnitt werden Wiktionary und DuckDuckGo angeboten. In `[External]` steht `%s` für die geöffnete Datei (fehlt es, wird die Datei angehängt), `%MyDir%` ist der Ordner des Plugins, und Umgebungsvariablen funktionieren; ohne den Abschnitt gibt es keinen Eintrag *Öffnen mit*.
 
 ## Sprachen
 
